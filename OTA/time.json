@@ -1,5 +1,5 @@
 {
-  "manualEffect": "tet",
+  "manualEffect": "",
   "defaultEffect": "stars",
   "effectSpeed": 1.0,
   "particleCount": 35,
