@@ -1,0 +1,21 @@
+⚙️ Cơ chế tự động thông minh của ứng dụng:
+1.
+Tự Động Nhận Diện Ngày Lễ:
+◦
+Ứng dụng sẽ đọc ngày tháng hiện tại trên Android TV (định dạng MM-dd).
+◦
+Nếu ngày hiện tại nằm trong khoảng từ 12-01 đến 12-31: Tự động bật hiệu ứng Tuyết Rơi Noel ("noel").
+◦
+Nếu ngày hiện tại nằm trong khoảng từ 01-15 đến 02-28: Tự động bật hiệu ứng Tết Nguyên Đán ("tet") (Hoa đào, hoa mai, bao lì xì đỏ, pháo hoa).
+◦
+Tương tự cho Mùa Thu ("autumn") và Hoa Anh Đào ("sakura").
+2.
+Chế Độ Bật Thủ Công Ép Buộc (manualEffect):
+◦
+Nếu bạn muốn bật ngay một hiệu ứng bất kỳ bất kể ngày tháng nào, chỉ cần điền tên hiệu ứng đó vào "manualEffect" trong file time.json (Ví dụ: "manualEffect": "tet" hoặc "noel").
+◦
+Nếu để rỗng "", ứng dụng sẽ tự động chạy theo lịch ngày lễ schedules.
+3.
+Hiệu Ứng Mặc Định (defaultEffect):
+◦
+Khi nằm ngoài các ngày lễ trên, ứng dụng sẽ chạy hiệu ứng mặc định (ví dụ: "stars" - Ngôi sao lấp lánh).
