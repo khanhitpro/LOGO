@@ -1,6 +1,12 @@
 {
+  "_instructions": {
+    "1_manualEffect": "Điền 'vip', 'noel', 'tet', 'autumn', 'sakura', 'stars' hoặc 'none' để ép buộc chạy ngay 1 hiệu ứng bất kể ngày tháng. Để rỗng '' để ứng dụng tự động chạy theo lịch phía dưới.",
+    "2_schedules": "Danh sách lịch ngày lễ tự động theo định dạng Tháng-Ngày (MM-dd). Ví dụ: '12-01' đến '12-31' là Noel, '01-15' đến '02-28' là Tết.",
+    "3_supportedEffects": "vip (vương miện & tiền vàng), noel (tuyết rơi), tet (hoa đào lì xì pháo hoa), autumn (lá thu rơi), sakura (hoa anh đào), stars (ngôi sao lấp lánh), none (tắt hiệu ứng)",
+    "4_speedAndCount": "effectSpeed: Tốc độ rơi (mặc định 1.0). particleCount: Số lượng hạt (từ 10 đến 80, mặc định 35)."
+  },
   "manualEffect": "",
-  "defaultEffect": "stars",
+  "defaultEffect": "vip",
   "effectSpeed": 1.0,
   "particleCount": 35,
   "schedules": [
